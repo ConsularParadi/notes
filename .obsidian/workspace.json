@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "4813ad3cdb949e5d",
+        "id": "ec135df47a3dc12f",
         "type": "tabs",
         "children": [
           {
-            "id": "37f8c76cf1f53968",
+            "id": "392a32b18fc7137a",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -40,7 +40,8 @@
             "state": {
               "type": "file-explorer",
               "state": {
-                "sortOrder": "alphabetical"
+                "sortOrder": "alphabetical",
+                "autoReveal": false
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -52,7 +53,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "finance",
+                "query": "mcp",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -538,12 +539,82 @@
             "state": {
               "type": "review-queue-list-view",
               "state": {},
+              "icon": "lucide-file",
+              "title": "Plugin no longer active"
+            }
+          },
+          {
+            "id": "9ba36dd43d5a665a",
+            "type": "leaf",
+            "state": {
+              "type": "review-queue-list-view",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Plugin no longer active"
+            }
+          },
+          {
+            "id": "3059c95ad8ace74e",
+            "type": "leaf",
+            "state": {
+              "type": "review-queue-list-view",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Plugin no longer active"
+            }
+          },
+          {
+            "id": "85ce800d6e15886d",
+            "type": "leaf",
+            "state": {
+              "type": "review-queue-list-view",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Plugin no longer active"
+            }
+          },
+          {
+            "id": "64fa7087baf4fb58",
+            "type": "leaf",
+            "state": {
+              "type": "review-queue-list-view",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Plugin no longer active"
+            }
+          },
+          {
+            "id": "88919182ba49c539",
+            "type": "leaf",
+            "state": {
+              "type": "review-queue-list-view",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Plugin no longer active"
+            }
+          },
+          {
+            "id": "4bcf2f06a6bd2cf5",
+            "type": "leaf",
+            "state": {
+              "type": "review-queue-list-view",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Plugin no longer active"
+            }
+          },
+          {
+            "id": "ab01e3347f40b846",
+            "type": "leaf",
+            "state": {
+              "type": "review-queue-list-view",
+              "state": {},
               "icon": "SpacedRepIcon",
               "title": "Notes Review Queue"
             }
           }
         ],
-        "currentTab": 42
+        "currentTab": 49
       }
     ],
     "direction": "horizontal",
@@ -572,55 +643,56 @@
       "pdf-plus:PDF++: Toggle auto-paste": false
     }
   },
-  "active": "37f8c76cf1f53968",
+  "active": "392a32b18fc7137a",
   "lastOpenFiles": [
-    "Fleeting Notes/Ansible.md",
-    "Fleeting Notes/Packer.md",
-    "Fleeting Notes/Environmental Economics.md",
-    "Fleeting Notes/Kubernetes.md",
-    "Fleeting Notes/Networks.md",
-    "Projects/Finance.md",
-    "Attachments/Images/Finance - 3.png",
-    "Attachments/Images/Finance - 2.png",
-    "Attachments/Images/Finance - 1.png",
-    "Attachments/Images/Finance.png",
-    "Fleeting Notes/Deep Learning.md",
-    "Projects/Clandestine Runway Detection/Untitled",
-    "excalibrain.md",
+    "Projects/K8-RAG/Progress Report.md",
     "Fleeting Notes/Svelte.md",
-    "Fleeting Notes/Unsupervised Learning.md",
-    "Fleeting Notes/Report - Emerging IT Architectures - U20210055.md",
-    "Fleeting Notes/Environmental Economics Problem Set 4 - Solutions.md",
-    "Temp/AI/AI.md",
-    "Fleeting Notes/DBMS.md",
+    "Fleeting Notes/Proxy.md",
+    "Fleeting Notes/Kubernetes.md",
+    "Attachments/Images/Kubernetes - Ingress.png",
+    "Attachments/Images/Pasted Image 20250305130312_950.png",
+    "Attachments/Images/Pasted image 20250401090936.png",
+    "Fleeting Notes/Load Balancer.md",
+    "Attachments/Images/Load Balancer - Cloud.png",
+    "Attachments/Images/Proxy - Reverse.png",
+    "Attachments/Images/Proxy - Forward.png",
+    "1. HOME/Tag Reference.md",
+    "Fleeting Notes/Proxy Server.md",
+    "Fleeting Notes/Terraform.md",
+    "Fleeting Notes/AI Agents.md",
+    "Fleeting Notes/RAG.md",
+    "Fleeting Notes/MCP.md",
+    "Projects/K8-RAG/Results.md",
+    "Fleeting Notes/Docker.md",
+    "Projects/K8-RAG/Experiments.md",
+    "Fleeting Notes/CAG.md",
+    "Fleeting Notes/Vector Database.md",
+    "Excalidraw/temp.md",
+    "Projects/K8-RAG/Existing Solutions.md",
+    "Projects/K8-RAG/Meeting Minutes.md",
+    "Projects/K8-RAG/Attachments/K8-RAG-Brainstorming-Mindmap.md",
+    "Projects/K8-RAG/Setup.md",
+    "Projects/K8-RAG/Project Report.md",
+    "Projects/K8-RAG/Brainstorming.md",
+    "Projects/PennyWise",
+    "Attachments/Images/Docker - Dockerfile Image Lauers.png",
+    "Fleeting Notes/Apache Kafka.md",
     "Resources/Media/Books/A Course in Machine Learning.md",
-    "Attachments/Images/Packer - intro.png",
-    "Areas/CS/Software Engineering.md",
-    "Temp/SE/DevOps.md",
+    "Temp/Programming/Languages/Rust/Introduction.md",
+    "Projects/K8-RAG/Attachments/Existing Solutions - K8sGPT-Advanced Approach.png",
+    "Projects/K8-RAG/Attachments/K8-RAG-Brainstorming-Mindmap.svg",
+    "Projects/K8-RAG/Attachments/K8sGPT-LogicFlow.excalidraw.svg",
+    "quartz/public/404.html",
+    "quartz/public/static/giscus/dark.css",
+    "quartz/public/static/giscus/light.css",
+    "quartz/public/static/giscus",
+    "quartz/public/index.xml",
+    "quartz/public/sitemap.xml",
+    "quartz/public/tags/index.html",
+    "quartz/public/tags",
+    "quartz/public/index.html",
+    "Projects/K8-RAG/Mind-Map.canvas",
     "1. HOME/Task Dashboard.canvas",
-    "Attachments/Images/Report - Emerging IT Architectures - U20210055 - 9.png",
-    "Attachments/Images/Report - Emerging IT Architectures - U20210055 - 8-1.png",
-    "Attachments/Images/Report - Emerging IT Architectures - U20210055 - 8.png",
-    "Attachments/Images/Report - Emerging IT Architectures - U20210055 - 7.png",
-    "Attachments/Images/Report - Emerging IT Architectures - U20210055 - 6.png",
-    "Temp/dump/ops-task-list.md",
-    "Temp/dump/amazon-ml.md",
-    "Temp/Task List.md",
-    "Temp/dump/dsa-task-list.md",
-    "Fleeting Notes/Go.md",
-    "Fleeting Notes/Python.md",
-    "Fleeting Notes/MLOps.md",
-    "Fleeting Notes/Data Pipelining.md",
-    "Areas/CS/AI.md",
-    "Excalidraw",
-    "Attachments/Docs/A Course in Machine Learning.pdf",
-    "Attachments/Docs/ciml-v0_9-all.pdf",
-    "Attachments/Docs",
-    "Resources/Media/Movies",
-    "Attachments",
-    "Attachments/Docs/Guide to Competitive Programming.pdf",
-    "Attachments/Docs/Practical Statistics for Data Scientists.pdf",
-    "Attachments/Images",
     "Distributed Systems.canvas"
   ]
 }

@@ -34,4 +34,6 @@ hello-cargo (project_path)
 >1. [Rust bootcamp - Harkirat Singh](https://youtu.be/qP7LzZqGh30)
 
 
+Memory Handling
 
+- Does not have a garbage collector

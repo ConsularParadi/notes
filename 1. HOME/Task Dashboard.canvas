@@ -3,7 +3,7 @@
 		{
 			"id":"ccbcd67299f0d3db",
 			"type":"text",
-			"text":"#### Work\n```tasks\n(happens today) OR ((happens before today) AND (not done)) \nsort by priority\nhide tags\ntag does not include #tasks/personal  \nshort mode\n```\n\n#### Personal\n```tasks\n(happens today) OR ((happens before today) AND (not done)) \nsort by priority\ntag include #tasks/personal\nhide tags\nshort mode\n```\n\n",
+			"text":"```tasks\n(happens today) OR ((happens before today) AND (not done)) \nsort by priority\nhide tags\nshort mode\n```\n\t\t\n",
 			"styleAttributes":{},
 			"x":-1500,
 			"y":-722,
@@ -113,7 +113,7 @@
 		{
 			"id":"cef409d5f6e25d1e",
 			"type":"text",
-			"text":"```tasks\nnot done\nis not recurring\nhappens in or before next 7 days\nsort by due\nhide tags\npriority below high\nshort mode\n```\n\n#### Recurring\n```tasks\nnot done\nis recurring\nhappens in or before next 7 days\nsort by due\nhide tags\npriority below high\nshort mode\n```\n",
+			"text":"```tasks\nnot done\nhappens in or before next 7 days\nsort by due\nis not recurring\nhide tags\npriority below high\nshort mode\n```\n\t\t\t\t\t\t\t\t\t\t\n#### Recurring\n```tasks\nnot done\nhappens in or before next 7 days\nsort by due\nis recurring\nhide tags\npriority below high\nshort mode\n```\n",
 			"styleAttributes":{},
 			"x":-640,
 			"y":-722,

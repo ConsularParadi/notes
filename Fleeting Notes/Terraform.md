@@ -1,6 +1,8 @@
 ---
 tags:
-  - cs/devops
+  - dev/ops
+  - dev/tool/terraform
+  - dev/concepts
 ---
 >[!summary]
 >Terraform is a IAC (Infrasture as Code) provisioning solution used to allocate resources and spin up virtual machines.
@@ -105,6 +107,7 @@ type = string
 }
 ```
 ##### Folder Structure
+- config.tf -> To store provider config using during [[Terraform#Docs#CLI Commands|init]] 
 - <u>.terraform</u> -> stores plugins initialized during [[Terraform#Docs#CLI Commands|init]].
 - <u>terraform.tfstate</u> -> stores current state of config.
 - <u>*.tfvars</u> -> To store values for variables declared in `main.tf` as `var_name_in_main.tf_file = value` 

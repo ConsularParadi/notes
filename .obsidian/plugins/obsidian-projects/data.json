@@ -5,86 +5,6 @@
       "fieldConfig": {
         "status": {
           "options": [
-            "to do",
-            "in progress",
-            "on hold",
-            "done"
-          ],
-          "richText": false
-        }
-      },
-      "defaultName": "",
-      "templates": [],
-      "excludedNotes": [],
-      "isDefault": false,
-      "dataSource": {
-        "kind": "folder",
-        "config": {
-          "path": "Projects/Clandestine Runway Detection",
-          "recursive": false
-        }
-      },
-      "newNotesFolder": "",
-      "views": [
-        {
-          "config": {},
-          "filter": {
-            "conditions": []
-          },
-          "colors": {
-            "conditions": []
-          },
-          "sort": {
-            "criteria": []
-          },
-          "id": "b6174870-d923-4a43-96c2-81cbf4dc83a4",
-          "name": "Table",
-          "type": "table"
-        },
-        {
-          "config": {
-            "groupByField": "status",
-            "includeFields": [],
-            "columns": {
-              "to do": {
-                "weight": 0,
-                "records": []
-              },
-              "in progress": {
-                "weight": 1,
-                "records": [
-                  "Projects/Clandestine Runway Detection/Understanding the Data.md"
-                ]
-              },
-              "on hold": {
-                "weight": 2
-              },
-              "done": {
-                "weight": 3
-              }
-            }
-          },
-          "filter": {
-            "conditions": []
-          },
-          "colors": {
-            "conditions": []
-          },
-          "sort": {
-            "criteria": []
-          },
-          "id": "177ef4ec-b34d-4de3-8c2c-9063aa501f09",
-          "name": "Kanban",
-          "type": "board"
-        }
-      ],
-      "id": "ef5b8cc7-5281-4eb1-a762-a95cbc322f29",
-      "name": "Clandestine Runway Detection"
-    },
-    {
-      "fieldConfig": {
-        "status": {
-          "options": [
             "unread",
             "reading",
             "read"
@@ -182,6 +102,147 @@
       ],
       "id": "896c1da1-1305-4229-904f-fe77caa316ed",
       "name": "Media Management"
+    },
+    {
+      "fieldConfig": {
+        "status": {
+          "options": [
+            "pending",
+            "ongoing",
+            "completed"
+          ],
+          "richText": true
+        }
+      },
+      "defaultName": "",
+      "templates": [],
+      "excludedNotes": [
+        "Projects/K8-RAG/Attachments/K8sGPT-LogicFlow.excalidraw.md",
+        "Projects/K8-RAG/Attachments/K8-RAG-Brainstorming-Mindmap.md"
+      ],
+      "isDefault": true,
+      "dataSource": {
+        "kind": "folder",
+        "config": {
+          "path": "Projects/K8-RAG",
+          "recursive": true
+        }
+      },
+      "newNotesFolder": "",
+      "views": [
+        {
+          "config": {
+            "includeFields": [],
+            "groupByField": "status",
+            "columns": {
+              "pending": {
+                "weight": 0,
+                "records": [
+                  "Projects/K8-RAG/Brainstorming.md",
+                  "Projects/K8-RAG/Progress Report.md"
+                ]
+              },
+              "ongoing": {
+                "weight": 1,
+                "records": [
+                  "Projects/K8-RAG/Existing Solutions.md",
+                  "Projects/K8-RAG/Setup.md"
+                ]
+              },
+              "completed": {
+                "weight": 2
+              }
+            }
+          },
+          "filter": {
+            "conditions": []
+          },
+          "colors": {
+            "conditions": []
+          },
+          "sort": {
+            "criteria": []
+          },
+          "id": "155fef0c-b696-4fe9-88db-95f28634f7d2",
+          "name": "Board",
+          "type": "board"
+        },
+        {
+          "config": {
+            "fieldConfig": {
+              "name": {
+                "hide": false
+              },
+              "path": {
+                "hide": true
+              }
+            }
+          },
+          "filter": {
+            "conditions": []
+          },
+          "colors": {
+            "conditions": []
+          },
+          "sort": {
+            "criteria": []
+          },
+          "id": "b025b223-4162-486a-a953-37e5ffba8a0f",
+          "name": "Table",
+          "type": "table"
+        }
+      ],
+      "id": "404f7b47-c62e-40f5-a765-ba6dcb03883c",
+      "name": "K8-RAG"
+    },
+    {
+      "fieldConfig": {},
+      "defaultName": "",
+      "templates": [],
+      "excludedNotes": [],
+      "isDefault": false,
+      "dataSource": {
+        "kind": "folder",
+        "config": {
+          "path": "Projects/PennyWise",
+          "recursive": true
+        }
+      },
+      "newNotesFolder": "",
+      "views": [
+        {
+          "config": {},
+          "filter": {
+            "conditions": []
+          },
+          "colors": {
+            "conditions": []
+          },
+          "sort": {
+            "criteria": []
+          },
+          "id": "3cd8382e-af31-40df-9b1a-9efc6865ad09",
+          "name": "Table",
+          "type": "table"
+        },
+        {
+          "config": {},
+          "filter": {
+            "conditions": []
+          },
+          "colors": {
+            "conditions": []
+          },
+          "sort": {
+            "criteria": []
+          },
+          "id": "ef7f2773-8957-4795-94a2-b6d50e570757",
+          "name": "Progess",
+          "type": "board"
+        }
+      ],
+      "id": "183b5586-d0bf-47c9-b4ee-73c707557a73",
+      "name": "Penny Wise"
     }
   ],
   "archives": [],
@@ -191,10 +252,6 @@
       "quoteStrings": "PLAIN"
     },
     "commands": [
-      {
-        "project": "ef5b8cc7-5281-4eb1-a762-a95cbc322f29",
-        "view": "177ef4ec-b34d-4de3-8c2c-9063aa501f09"
-      },
       {
         "project": "896c1da1-1305-4229-904f-fe77caa316ed",
         "view": "3c0a6e0c-7a43-4aec-90f3-b404b8e61c31"

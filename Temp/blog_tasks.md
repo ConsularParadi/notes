@@ -1,0 +1,3 @@
+- [ ]  Select a topic for this week (homelab, linux etc.)
+- [ ] Create personal detailed notes for the topic
+- [ ] Write a blog to get people started with the app with basic intuition

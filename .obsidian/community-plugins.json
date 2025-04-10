@@ -23,5 +23,6 @@
   "advanced-canvas",
   "obsidian-book-search-plugin",
   "calendar",
-  "pdf-plus"
+  "pdf-plus",
+  "obsidian-pandoc"
 ]

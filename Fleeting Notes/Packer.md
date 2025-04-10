@@ -1,17 +1,18 @@
 > [!tldr]
 > Creates identical images for multiple cloud infrastructure platforms from a single configuration file.
 
+##### Hello
 
 #### Advantages
-1. Version controlled
-2. Cross platform consistency
-3. Automate everything
+2. Version controlled
+3. Cross platform consistency
+4. Automate everything
 
 #### Stages
-1. Builder -> platform responsible for creating the image
+5. Builder -> platform responsible for creating the image
 	- Base Image
-2. Provisioners -> are used to provide instructions to configure/modify the base image
-3. Post-processors -> run after builders and provisioners and can be used to upload artifacts, compress and repackage files/images
+6. Provisioners -> are used to provide instructions to configure/modify the base image
+7. Post-processors -> run after builders and provisioners and can be used to upload artifacts, compress and repackage files/images
 
 ![[Packer - intro.png]]
 

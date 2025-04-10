@@ -3,8 +3,12 @@ tags:
   - cs/programming
 status: ongoing
 ---
-![[Svelte - differences from react.png]]
+#### How to start a svelte project
+`npx sv create`
 
+![[Svelte - differences from react.png]]
+####  Project Structure
+- package.json: 
 ##### Reactive Components
 The state of component changes as soon as any of the variables are changed.
 
