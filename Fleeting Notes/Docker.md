@@ -1,9 +1,13 @@
 ---
 tags:
-  - dev/infrastructure
-  - dev/docker
   - dev/concepts
+  - dev/containers
 ---
+# What
+Containerization
+# Why
+# How
+
 ## Dockerfile
 
 #### Image Layers

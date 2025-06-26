@@ -3,6 +3,7 @@ tags:
   - dev/ops
   - dev/tool/terraform
   - dev/concepts
+status: ongoing
 ---
 >[!summary]
 >Terraform is a IAC (Infrasture as Code) provisioning solution used to allocate resources and spin up virtual machines.

@@ -1,12 +1,11 @@
 ---
 tags:
-  - cs/engineering
+  - dev/system-design
 ---
 ![[System Design - Production Pipeline.png]]
 
 > [!attention] 
 > Do not debug issues directly on the production server, instead use a staging area to debug and test patch fixes.
-
 
 Good Design:
 - Scalabillity
@@ -107,6 +106,7 @@ Prevents multiple requests from a single user
 			- Caching db query results - LRU, LFU, FIFO
 			- Better read results
 2. CDN (Content Delivery Networks)
+	Uses [Anycast](https://www.cloudflare.com/learning/cdn/glossary/anycast-network/) protocol to connect edge computers to ELB and store frequent documents in cache.
 	- Pull Based
 		- For static content
 		- Passive Management
@@ -166,10 +166,10 @@ In-Memory
 
 ##### Scaling
 Vertical
-- Increase individual server capability
+- Increase individual server's physical resources
 Horizontal
 - Increase machines in a cluster
-\
+- Requires load balancer to redirect multiple requests to different servers running same application 
 ##### Databse Sharding
 - range-based
 - directory-based
@@ -183,3 +183,36 @@ Horizontal
 - Caching
 - Indexing
 - Query Optimization
+#### API Gateway
+- Centralized entry point for API calls, acting as a reverse proxy that routes requests from clients to backend services and back
+- An authenticator can be attached to authenticate requests
+![[System Design - API Gateway.png]]
+#### Message Queues
+- SQS/Queue -> only one user gets the message
+	- Cannot trigger multiple services simultaneously
+- Pub-Sub/Event Driven Architecture -> Multiple users can ingest the announcement
+	- No Acknowledgement
+- Fan out architecture
+![[System Design - Fan Out.png]]
+
+#### Traffic Patterns
+- Youtube vs Netflix vs JioHotstar
+#### Serverless
+- No manual infrastructure management required
+- Trade Off
+	- No configuration available
+	- Cold start
+	- Fixed duration for response
+	- Vendor lock in (AWS)
+	- DDOS
+	- Stateless
+
+#### Virtualization
+- To isolate and pre-install dependencies (reduces setup time & unexpected hardware-software incompatibility)
+- Virtual Machine
+	- cons - still takes time to start, heavy on disk, ram and cpu
+- Containerization
+	- uses host kernel
+	- pros - lightweight
+	- Container orchestration - automating deployment, management and scaling of container applications
+	- 

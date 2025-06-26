@@ -1,3 +1,8 @@
+---
+tags:
+  - meta/index
+---
+
 # 🏷️ Tag Reference
 
 A personal index to keep my tags clean, consistent, and easy to search.
@@ -30,6 +35,7 @@ A personal index to keep my tags clean, consistent, and easy to search.
 - `#dev/messaging`
 - `#dev/security`
 - `#dev/ops`
+- `#dev/monitoring`
 
 ---
 

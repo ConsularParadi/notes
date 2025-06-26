@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "ec135df47a3dc12f",
+        "id": "c481ab8eb3a7c8b4",
         "type": "tabs",
         "children": [
           {
-            "id": "392a32b18fc7137a",
+            "id": "f898f5e77676dfd5",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Fleeting Notes/Kubernetes.md",
+                "file": "Fleeting Notes/Docker.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Kubernetes"
+              "title": "Docker"
             }
           }
         ]
@@ -53,7 +53,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "mcp",
+                "query": "K8-RAG",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -78,8 +78,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "91fb6dcaadda68e4",
@@ -609,12 +608,152 @@
             "state": {
               "type": "review-queue-list-view",
               "state": {},
+              "icon": "lucide-file",
+              "title": "Plugin no longer active"
+            }
+          },
+          {
+            "id": "6a71bc21837eade6",
+            "type": "leaf",
+            "state": {
+              "type": "review-queue-list-view",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Plugin no longer active"
+            }
+          },
+          {
+            "id": "a13486fdeb6364e0",
+            "type": "leaf",
+            "state": {
+              "type": "review-queue-list-view",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Plugin no longer active"
+            }
+          },
+          {
+            "id": "30609e3749310b5d",
+            "type": "leaf",
+            "state": {
+              "type": "review-queue-list-view",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Plugin no longer active"
+            }
+          },
+          {
+            "id": "f128dcf698d77ade",
+            "type": "leaf",
+            "state": {
+              "type": "review-queue-list-view",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Plugin no longer active"
+            }
+          },
+          {
+            "id": "633274f47c02bbbb",
+            "type": "leaf",
+            "state": {
+              "type": "review-queue-list-view",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Plugin no longer active"
+            }
+          },
+          {
+            "id": "0d9a3718c104520a",
+            "type": "leaf",
+            "state": {
+              "type": "review-queue-list-view",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Plugin no longer active"
+            }
+          },
+          {
+            "id": "15f81cc38e74813f",
+            "type": "leaf",
+            "state": {
+              "type": "review-queue-list-view",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Plugin no longer active"
+            }
+          },
+          {
+            "id": "2fe2d76a6c3be33b",
+            "type": "leaf",
+            "state": {
+              "type": "review-queue-list-view",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Plugin no longer active"
+            }
+          },
+          {
+            "id": "51729b93e13b7d6c",
+            "type": "leaf",
+            "state": {
+              "type": "review-queue-list-view",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Plugin no longer active"
+            }
+          },
+          {
+            "id": "2205acb23eca8731",
+            "type": "leaf",
+            "state": {
+              "type": "review-queue-list-view",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Plugin no longer active"
+            }
+          },
+          {
+            "id": "9e506f1496e3ac66",
+            "type": "leaf",
+            "state": {
+              "type": "review-queue-list-view",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Plugin no longer active"
+            }
+          },
+          {
+            "id": "9b15e418eb085ad4",
+            "type": "leaf",
+            "state": {
+              "type": "review-queue-list-view",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Plugin no longer active"
+            }
+          },
+          {
+            "id": "ea5b89909940d6c9",
+            "type": "leaf",
+            "state": {
+              "type": "review-queue-list-view",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Plugin no longer active"
+            }
+          },
+          {
+            "id": "055ab2570cb15814",
+            "type": "leaf",
+            "state": {
+              "type": "review-queue-list-view",
+              "state": {},
               "icon": "SpacedRepIcon",
               "title": "Notes Review Queue"
             }
           }
         ],
-        "currentTab": 49
+        "currentTab": 63
       }
     ],
     "direction": "horizontal",
@@ -643,45 +782,47 @@
       "pdf-plus:PDF++: Toggle auto-paste": false
     }
   },
-  "active": "392a32b18fc7137a",
+  "active": "f898f5e77676dfd5",
   "lastOpenFiles": [
-    "Projects/K8-RAG/Progress Report.md",
+    "Fleeting Notes/System Design.md",
+    "Attachments/Images/System Design - Fan Out.png",
+    "Attachments/Images/System Design - API Gateway.png",
+    "Areas/Dev.md",
+    "Fleeting Notes/LLD.md",
+    "Areas/CS.md",
+    "Fleeting Notes/DNS.md",
+    "Fleeting Notes/Network Infrastructure.md",
+    "Fleeting Notes/Internet.md",
+    "Areas/AI.md",
     "Fleeting Notes/Svelte.md",
-    "Fleeting Notes/Proxy.md",
+    "Fleeting Notes/Data Pipelining.md",
+    "1. HOME/Home.md",
+    "Fleeting Notes/Prometheus.md",
+    "Areas/CS/Software Engineering.md",
+    "Fleeting Notes/eBPF.md",
     "Fleeting Notes/Kubernetes.md",
-    "Attachments/Images/Kubernetes - Ingress.png",
+    "Fleeting Notes/Database.md",
+    "Projects/K8-RAG/Progress Report.md",
+    "Fleeting Notes/Apache Kafka.md",
+    "Projects/K8-RAG/Brainstorming.md",
+    "1. HOME/Tag Reference.md",
+    "Attachments/Docs/The Fault in Our Stars.pdf.md",
+    "Resources/Media/Books/The Fault in Our Stars.md",
+    "Projects/K8-RAG/K8-RAG.md",
+    "Projects/PennyWise/PennyWise.md",
+    "1. HOME/Untitled",
+    "1. HOME/Task Dashboard.canvas",
+    "Temp/SE/DBMS/Relational Model.md",
+    "Areas/Dev",
     "Attachments/Images/Pasted Image 20250305130312_950.png",
+    "Attachments/Images/ArgoCD - Flow.png",
+    "Attachments/Images/GitOps - Pull Deployment.png",
+    "Attachments/Images/GitOps - Flow.png",
+    "Attachments/Images/Kubernetes - Ingress.png",
     "Attachments/Images/Pasted image 20250401090936.png",
-    "Fleeting Notes/Load Balancer.md",
     "Attachments/Images/Load Balancer - Cloud.png",
     "Attachments/Images/Proxy - Reverse.png",
-    "Attachments/Images/Proxy - Forward.png",
-    "1. HOME/Tag Reference.md",
-    "Fleeting Notes/Proxy Server.md",
-    "Fleeting Notes/Terraform.md",
-    "Fleeting Notes/AI Agents.md",
-    "Fleeting Notes/RAG.md",
-    "Fleeting Notes/MCP.md",
-    "Projects/K8-RAG/Results.md",
-    "Fleeting Notes/Docker.md",
-    "Projects/K8-RAG/Experiments.md",
-    "Fleeting Notes/CAG.md",
-    "Fleeting Notes/Vector Database.md",
-    "Excalidraw/temp.md",
-    "Projects/K8-RAG/Existing Solutions.md",
-    "Projects/K8-RAG/Meeting Minutes.md",
-    "Projects/K8-RAG/Attachments/K8-RAG-Brainstorming-Mindmap.md",
-    "Projects/K8-RAG/Setup.md",
-    "Projects/K8-RAG/Project Report.md",
-    "Projects/K8-RAG/Brainstorming.md",
     "Projects/PennyWise",
-    "Attachments/Images/Docker - Dockerfile Image Lauers.png",
-    "Fleeting Notes/Apache Kafka.md",
-    "Resources/Media/Books/A Course in Machine Learning.md",
-    "Temp/Programming/Languages/Rust/Introduction.md",
-    "Projects/K8-RAG/Attachments/Existing Solutions - K8sGPT-Advanced Approach.png",
-    "Projects/K8-RAG/Attachments/K8-RAG-Brainstorming-Mindmap.svg",
-    "Projects/K8-RAG/Attachments/K8sGPT-LogicFlow.excalidraw.svg",
     "quartz/public/404.html",
     "quartz/public/static/giscus/dark.css",
     "quartz/public/static/giscus/light.css",
@@ -689,10 +830,7 @@
     "quartz/public/index.xml",
     "quartz/public/sitemap.xml",
     "quartz/public/tags/index.html",
-    "quartz/public/tags",
-    "quartz/public/index.html",
     "Projects/K8-RAG/Mind-Map.canvas",
-    "1. HOME/Task Dashboard.canvas",
     "Distributed Systems.canvas"
   ]
 }

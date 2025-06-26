@@ -275,9 +275,24 @@ Allows automated software operator in stateful applications. (Custom Control Loo
 - makes use of CRDs (Custom Resource Definitions)
 - application-specific knowledge to automate entire lifecycle management
 
+##### ConfigMaps
+Configuration files for 
 
 
 
+## Control Plane
+##### Components
+1. API Server
+	1. Communication between components, talks with kubelet inside a node for healthcheck
+	2. Webhook communication
+
+> [!question] 
+> podgroups and instance groups in cluster communication
+
+ > [!question] 
+ > What are cloud controller managers
+ 
+ 
 
 
 
